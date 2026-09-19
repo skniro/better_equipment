@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "butter_equipment:diamond_iron_axe_from_smithing"
+        "recipes": "butter_equipment:diamond_iron_axe_from_smithing"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

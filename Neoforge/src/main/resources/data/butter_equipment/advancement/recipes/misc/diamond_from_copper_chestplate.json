@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "butter_equipment:diamond_from_copper_chestplate"
+        "recipes": "butter_equipment:diamond_from_copper_chestplate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

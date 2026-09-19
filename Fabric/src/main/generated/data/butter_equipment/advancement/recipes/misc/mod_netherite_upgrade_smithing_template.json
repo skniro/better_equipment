@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "butter_equipment:mod_netherite_upgrade_smithing_template"
+        "recipes": "butter_equipment:mod_netherite_upgrade_smithing_template"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
