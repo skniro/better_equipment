@@ -21,5 +21,5 @@ pluginManagement {
 }
 
 rootProject.name = 'BetterEquipment-26.4'
-include("Fabric", "Neoforge", "Common")
-//include("Fabric", "Forge", "Neoforge", "Common")
+//include("Fabric", "Neoforge", "Common")
+include("Fabric", "Forge", "Neoforge", "Common")
